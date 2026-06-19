@@ -1,0 +1,13 @@
+{
+  "itemGroup.locometal_armor": "Example Mod Tab",
+  "block.locometal_armor.example_block": "Example Block",
+  "item.locometal_armor.example_item": "Example Item",
+
+  "locometal_armor.configuration.title": "Create: Locometal Armor Configs",
+  "locometal_armor.configuration.section.locometal_armor.common.toml": "Create: Locometal Armor Configs",
+  "locometal_armor.configuration.section.locometal_armor.common.toml.title": "Create: Locometal Armor Configs",
+  "locometal_armor.configuration.items": "Item List",
+  "locometal_armor.configuration.logDirtBlock": "Log Dirt Block",
+  "locometal_armor.configuration.magicNumberIntroduction": "Magic Number Text",
+  "locometal_armor.configuration.magicNumber": "Magic Number"
+}
